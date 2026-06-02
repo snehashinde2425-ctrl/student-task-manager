@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>📚 Student Task Manager</h1>
+
+        <p class="quote" id="quote">
+            Stay focused and keep learning.
+        </p>
+
+        <div class="input-section">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task..."
+            >
+            <button type="button" onclick="addTask()">Add Task</button>
+        </div>
+
+        <div class="filters">
+            <button type="button" onclick="filterTasks('all')">All</button>
+            <button type="button" onclick="filterTasks('completed')">Completed</button>
+            <button type="button" onclick="filterTasks('pending')">Pending</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <div class="stats" id="stats">
+            Total Tasks: 0
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
